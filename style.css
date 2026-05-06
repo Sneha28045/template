@@ -1,0 +1,15 @@
+.container{
+    border:2px solid green;
+    display:flex;
+    margin:0;
+}
+.left-image img{
+    
+ width: 120px;       
+    height: 120px;      
+    object-fit: cover;  /* Keeps the trees from looking squashed */
+    border-radius: 8px; /* Makes the corners rounded */
+}
+.img{
+    overflow-clip-margin:
+}
